@@ -25,6 +25,7 @@ export const DINGKE_DECKS: { label: string; url: string }[] = [
   { label: '慈经定课', url: DEFAULT_DINGKE_DECK_URL },
   { label: '慈经+八三定课', url: `${R2_BASE}/shared/cijing-basan-dingke/index.html` },
   { label: '皈依定课', url: `${R2_BASE}/shared/guiyi-dingke/index.html` },
+  { label: '皈依+八段锦定课', url: `${R2_BASE}/shared/guiyi-baduanjin-dingke/index.html` },
 ]
 
 /** Both tracks are the ones extracted from the deck, uploaded once to R2. */
