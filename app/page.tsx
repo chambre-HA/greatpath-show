@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import Image from 'next/image'
+import SiteHeader from '@/components/SiteHeader'
 import { ArrowRight, History, School, X, Settings } from 'lucide-react'
 
 interface RecentClass {
@@ -140,7 +141,9 @@ export default function Home() {
   }
 
   return (
-    <main className="min-h-screen premium-glow-bg flex items-center justify-center relative p-4">
+    <div className="flex min-h-screen flex-col">
+    <SiteHeader />
+    <main className="flex-1 premium-glow-bg flex items-center justify-center relative p-4">
       <div className="w-full max-w-md space-y-8 z-10">
         {/* Logo and Header */}
         <div className="text-center space-y-3">
@@ -267,6 +270,7 @@ export default function Home() {
         </p>
       </div>
     </main>
+    </div>
   )
 }
 
